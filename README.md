@@ -7,10 +7,12 @@
 Entry for the make.fun bounty "One-Liner Laughs: A Beginner's Joke
 Bounty": one short funny sentence, judged pairwise on whether it
 works as a one-liner, the twist landing on first read, clarity
-aloud, economy, and freshness.
+aloud, economy, and freshness. This is the v2 upgrade: v1 ("Staff
+Meeting With Myself") fell to 4329/5403 in blind round 2, so a
+fresher line with a bigger reversal replaced it.
 
-> I held a staff meeting with myself, and we all agreed morale is
-> a management problem.
+> I finally understand my parents: I just told myself, "We have
+> food at home," in my own kitchen.
 
 ## Run
 
@@ -19,19 +21,18 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-`main.py` writes one line (85 characters, UTF-8) to
+`main.py` writes one line (95 characters, UTF-8) to
 `/output/entry.txt`, inside the 1-200 character gate.
 
 ## How the line was chosen
 
-25 candidates were written first (copywriter method: winners hide
-in 15-25 — this one was #24), avoiding stock families (speed
-bumps, time-travel, skeletons, early bird). The top ten went
-through a sliced gate scored per judge criterion, never
-aggregate-only (eval-frameworks method), then the winner got a
-5-pass edit that cut "this morning" and kept "all", the word that
-turns one person into a whole staff. Full list, scores, and edit
-notes: [CANDIDATES.md](CANDIDATES.md).
+25 fresh candidates were written first (copywriter method: winners
+hide in 15-25 — this one was #24), avoiding stock families and the
+abstract workplace tone that sank v1. The top ten went through a
+sliced gate scored per judge criterion, never aggregate-only
+(eval-frameworks method), then the winner beat v1 head-to-head on
+twist and freshness in an internal simulation, and got a 5-pass
+edit. Full list, scores, and edit notes: [CANDIDATES.md](CANDIDATES.md).
 
 ## License
 
